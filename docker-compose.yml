@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  app:
+    build: .
+    image: upadhyaatdockerhub/gscomp389-app:latest
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: practice123
+      MYSQL_DATABASE: gscomp389
+    ports:
+      - "3306:3306"
